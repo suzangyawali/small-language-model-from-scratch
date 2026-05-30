@@ -1,5 +1,9 @@
-train.bin
-validation.bin
-best_model_params.pt
+.idea/
+.vscode/
+.vscode-server
+.cursor-server
+.windsurf-server
+.lightning_studio/
+
+*.pyc
 __pycache__/
-.ipynb_checkpoints/
